@@ -21,3 +21,11 @@ Use Microsoft SQL Server and run each read-only script in its own dataset’s da
 - **[Road safety](https://www.gov.uk/government/statistical-data-sets/road-safety-open-data)** uses the 2021–2025 Great Britain extract as Collisions, Casualty and Vehicle. Check the year range before comparing updated releases. Keep records without coordinates for non-spatial totals. Contains public sector information licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
 
 The SQL samples include selected original queries and portfolio adaptations. Aggregate results were checked against the source spreadsheets and CSVs. No raw customer data, database backups or embedded Power BI models are distributed.
+
+## Project repositories
+
+| Project | Question | Evidence |
+|---|---|---|
+| [Olist](https://github.com/midoeletsh2005-ux/olist-ecommerce-analysis) | How do customer ratings vary with delivery delays? | 95,824 reviewed orders · SQL queries · 11 DAX measures · 3 dashboard pages |
+| [BikeStore](https://github.com/midoeletsh2005-ux/bikestore-sales-analysis) | Which orders should count toward sales? | 1,445 completed orders · SQL reconciliation · Power BI model |
+| [GB road safety](https://github.com/midoeletsh2005-ux/gb-road-safety) | Can three tables be joined without double counting? | 513,801 collisions · data quality checks in progress |
